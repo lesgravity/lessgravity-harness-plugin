@@ -1,0 +1,34 @@
+{
+  "name": "lessgravity",
+  "version": "1.0.0",
+  "description": "Native Lessgravity platform integration for OpenAI Codex CLI: session memory, execution plans, subagent orchestration, PC Bridge sync, interactive UI questions & persistent terminals.",
+  "author": {
+    "name": "Lessgravity",
+    "url": "https://github.com/lesgravity"
+  },
+  "homepage": "https://github.com/lesgravity/lessgravity-harness-plugin",
+  "repository": "https://github.com/lesgravity/lessgravity-harness-plugin",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "instructions": "./AGENTS.md",
+  "skills": [
+    "./skills/lessgravity-memory/SKILL.md",
+    "./skills/lessgravity-subagents/SKILL.md",
+    "./skills/lessgravity-workspace/SKILL.md",
+    "./skills/lessgravity-terminals/SKILL.md"
+  ],
+  "mcpServers": {
+    "lessgravity": {
+      "command": "node",
+      "args": ["./mcp/server.mjs"]
+    }
+  },
+  "keywords": [
+    "lessgravity",
+    "mcp",
+    "memory",
+    "subagents",
+    "workspace",
+    "codex"
+  ]
+}

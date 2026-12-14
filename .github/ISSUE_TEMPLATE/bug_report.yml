@@ -1,0 +1,45 @@
+name: Сообщить об ошибке
+description: Проблема с подключением MCP-моста, манифестами, скиллами или работой плагина в одном из харнессов.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Не прикладывайте `LESSGRAVITY_GATEWAY_TOKEN`, API-ключи, токены аккаунтов и личные данные.
+
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Харнесс
+      options:
+        - Claude Code
+        - OpenAI Codex CLI
+        - OpenCode
+        - Gemini CLI
+        - Несколько / MCP-мост
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Версии плагина, харнесса и Node.js
+      placeholder: например, plugin v1.0.0 · claude-code 1.x · Node v22.14 · macOS arm64
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание проблемы и шаги воспроизведения
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи и диагностический вывод (без токенов)
+      render: shell
+    validations:
+      required: false

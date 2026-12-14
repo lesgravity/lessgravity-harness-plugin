@@ -1,0 +1,25 @@
+# Lessgravity MCP configuration for OpenAI Codex CLI (~/.codex/config.toml)
+#
+# Option 1 (Recommended — works in both Sandbox & PC Bridge with automatic session header forwarding):
+# Stdio MCP bridge powered by the zero-dependency Node.js server in this plugin.
+
+[mcp_servers.lessgravity]
+command = "node"
+args = ["./mcp/server.mjs"]
+env_vars = [
+  "LESSGRAVITY_GATEWAY_URL",
+  "LESSGRAVITY_GATEWAY_TOKEN",
+  "LESSGRAVITY_SESSION_ID",
+]
+startup_timeout_sec = 15
+tool_timeout_sec = 600
+
+# Option 2 (Direct Streamable HTTP transport to Lessgravity Gateway):
+# Uncomment and adjust URL if you prefer Codex CLI to connect directly to /v1/mcp without stdio.
+#
+# [mcp_servers.lessgravity]
+# url = "http://127.0.0.1:8787/v1/mcp"
+# bearer_token_env_var = "LESSGRAVITY_GATEWAY_TOKEN"
+# env_http_headers = { "X-Lessgravity-Session-Id" = "LESSGRAVITY_SESSION_ID" }
+# startup_timeout_sec = 15
+# tool_timeout_sec = 600

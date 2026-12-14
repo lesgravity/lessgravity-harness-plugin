@@ -1,0 +1,20 @@
+{
+  "name": "lessgravity",
+  "version": "1.0.0",
+  "description": "Native Lessgravity platform integration for Claude Code: session memory, execution plans, subagent orchestration, PC Bridge sync, interactive UI questions & persistent terminals.",
+  "author": {
+    "name": "Lessgravity",
+    "url": "https://github.com/lesgravity"
+  },
+  "homepage": "https://github.com/lesgravity/lessgravity-harness-plugin",
+  "repository": "https://github.com/lesgravity/lessgravity-harness-plugin",
+  "license": "MIT",
+  "keywords": [
+    "lessgravity",
+    "mcp",
+    "memory",
+    "subagents",
+    "workspace",
+    "claude-code"
+  ]
+}

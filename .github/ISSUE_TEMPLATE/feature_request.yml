@@ -1,0 +1,11 @@
+name: Предложить улучшение
+description: Идея по новым скиллам, slash-командам, субагентам или поддержке новых возможностей харнессов.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание предложения и сценарий использования
+    validations:
+      required: true

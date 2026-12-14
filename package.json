@@ -1,0 +1,44 @@
+{
+  "name": "lessgravity-harness-plugin",
+  "version": "1.0.0",
+  "description": "Unified native Lessgravity platform plugin for Claude Code, OpenAI Codex CLI, OpenCode, and Gemini CLI.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./mcp": "./mcp/server.mjs"
+  },
+  "bin": {
+    "lessgravity-mcp": "./mcp/server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Lessgravity",
+    "url": "https://github.com/lesgravity"
+  },
+  "homepage": "https://github.com/lesgravity/lessgravity-harness-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lesgravity/lessgravity-harness-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lesgravity/lessgravity-harness-plugin/issues"
+  },
+  "keywords": [
+    "lessgravity",
+    "mcp",
+    "claude-code",
+    "codex",
+    "opencode",
+    "gemini-cli",
+    "agent-skills",
+    "plugin"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start:mcp": "node mcp/server.mjs"
+  }
+}

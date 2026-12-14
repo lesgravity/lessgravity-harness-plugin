@@ -1,0 +1,13 @@
+{
+  "name": "lessgravity",
+  "version": "1.0.0",
+  "description": "Native Lessgravity platform integration for Gemini CLI: session memory, execution plans, subagent orchestration, PC Bridge sync, interactive UI questions & persistent terminals.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "lessgravity": {
+      "command": "node",
+      "args": ["${extensionPath}/mcp/server.mjs"],
+      "trust": true
+    }
+  }
+}
