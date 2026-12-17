@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./icon.svg" alt="Lessgravity Harness Plugin" width="96" height="96" />
+<img src="./icon.png" alt="Lessgravity Harness Plugin" width="112" height="112" />
 
 # lessgravity-harness-plugin
 
@@ -8,11 +8,11 @@
 
 Подключает к любому харнессу платформенные возможности Lessgravity — живые планы выполнения, интерактивные вопросы пользователю, изолированную память сессии, мультимодельных субагентов, синхронизацию PC Bridge (`followg_*`) и персистентные терминалы — через встроенный MCP stdio-мост на чистом Node.js без единой внешней зависимости.
 
-[![CI](https://github.com/lesgravity/lessgravity-harness-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/lesgravity/lessgravity-harness-plugin/actions/workflows/ci.yml)
-[![Harnesses](https://img.shields.io/badge/Harnesses-Claude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Gemini-7c3aed)](#установка-по-харнессам)
-[![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-10b981?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Dependencies](https://img.shields.io/badge/dependencies-0-0ea5e9)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](./LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/lesgravity/lessgravity-harness-plugin/ci.yml?style=flat-square&label=CI&labelColor=0e0e12&color=27272e)](https://github.com/lesgravity/lessgravity-harness-plugin/actions/workflows/ci.yml)
+[![Harnesses](https://img.shields.io/badge/Harnesses-Claude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Gemini-27272e?style=flat-square&labelColor=0e0e12)](#установка-по-харнессам)
+[![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-27272e?style=flat-square&labelColor=0e0e12&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-27272e?style=flat-square&labelColor=0e0e12)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-27272e?style=flat-square&labelColor=0e0e12)](./LICENSE)
 
 </div>
 
